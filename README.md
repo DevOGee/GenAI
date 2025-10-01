@@ -1,2 +1,2 @@
 # GenAI
-Building Generative AI Applications through the BCS Jaseci Lab ecosystem
+Building Generative AI Applications through the BCS Jaseci Lab ecosystems
